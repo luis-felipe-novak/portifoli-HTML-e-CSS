@@ -1,0 +1,24 @@
+:root{
+    --cor-fundo:#000000;
+    --cor-texto:#f6f6f6;
+    --cor-destaque:#22D4FD;
+    --cor-botão-fundo:#22D4FD;
+    --cor-botao-texto:000000;
+    --fonte-principal: 'Krona One', sans-serif;
+    --fonte-secundaria;'Monteserrat',sans-serif;
+
+}
+
+  *{
+    margim: 0;
+    padding :0;
+    box-sizing: border-box;
+ }
+
+body {  background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+}
+
+strong{
+    color: var(--cor-destaque);
+}
